@@ -1,0 +1,59 @@
+# MCDR
+config/
+logs/
+server/
+plugins/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.trae/
+
+# 旧的临时文件
+waypoint_manager/
+templates/
+example-website/
+WaypointManager.py
+waypoint_manager.py
+waypoint_api.py
+web_api.py
+API_DOCUMENTATION.md
+IMAGE-UPLOAD-GUIDE.md
+QUICK_START.md
+README_FINAL.md
+WAYPOINT_PLUGIN_README.md
+WORKFLOW.md
+mc-website-INTEGRATION.md
+nextjs-integration-example.ts
+
+# OS
+.DS_Store
+Thumbs.db
